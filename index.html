@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Parahyangan Utama Jaya - Konstruksi & Perumahan</title>
+    <!-- Tailwind CSS CDN untuk styling yang modern dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Inter untuk tampilan yang profesional -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <!-- AOS Library untuk animasi scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-hero {
+            /* URL placeholder gambar latar belakang diperbaiki agar tidak menampilkan teks dimensi */
+            background-image: url('https://placehold.co/1920x1080/0d3a5a');
+            background-size: cover;
+            background-position: center;
+        }
+        .hero-logo-container {
+            width: 150px;
+            height: auto;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+    <!-- Header & Navigation Bar -->
+    <header class="bg-gray-800 bg-opacity-75 backdrop-blur-md sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Logo Perusahaan -->
+            <a href="#" class="block w-48">
+                <!-- Perbaiki src gambar logo di sini -->
+                <img src="pt-removebg-preview.png" alt="Logo PT Parahyangan Utama Jaya" class="h-10 object-contain">
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#beranda" class="text-gray-300 hover:text-white transition-colors duration-300">Beranda</a>
+                <a href="#proyek" class="text-gray-300 hover:text-white transition-colors duration-300">Proyek</a>
+                <a href="#material" class="text-gray-300 hover:text-white transition-colors duration-300">Material</a>
+                <a href="#tentang" class="text-gray-300 hover:text-white transition-colors duration-300">Tentang Kami</a>
+                <a href="#kontak" class="text-gray-300 hover:text-white transition-colors duration-300">Kontak</a>
+            </div>
+            <!-- Tombol untuk mobile menu -->
+            <button class="md:hidden text-gray-300 hover:text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="beranda" class="bg-hero min-h-screen flex items-center justify-center text-center p-6">
+            <div class="bg-black bg-opacity-60 rounded-xl p-12 max-w-4xl" data-aos="zoom-in" data-aos-duration="2000">
+                <div class="hero-logo-container mb-8">
+                    <!-- Perbaiki src gambar logo di sini juga -->
+                    <img src="pt-removebg-preview.png" alt="Logo PT Parahyangan Utama Jaya" class="w-full h-auto object-contain" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="500">
+                </div>
+                <!-- Mengubah teks utama sesuai permintaan -->
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight">
+                    PT Parahyangan Utama Jaya
+                </h1>
+                <p class="mt-6 text-xl md:text-2xl text-gray-200" data-aos="fade-up" data-aos-delay="1000" data-aos-duration="2000">
+                    Solusi terdepan dalam konstruksi dan perumahan
+                </p>
+                <a href="#proyek" class="mt-8 inline-block px-8 py-4 bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold text-lg rounded-full shadow-lg transform transition-transform duration-300 hover:scale-105" data-aos="fade-up" data-aos-delay="1500" data-aos-duration="2000">
+                    Lihat Proyek Unggulan Kami
+                </a>
+            </div>
+        </section>
+
+        <!-- Proyek Unggulan Section -->
+        <section id="proyek" class="py-20 px-6">
+            <div class="container mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up" data-aos-duration="2000">Proyek Unggulan</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Contoh Proyek 1 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105" data-aos="fade-up" data-aos-delay="200" data-aos-duration="2000">
+                        <img src="https://placehold.co/600x400/1e293b/a1a1aa?text=Proyek+Perumahan+Mewah" alt="Proyek Perumahan" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-white">Perumahan Grand Parahyangan</h3>
+                            <p class="mt-2 text-gray-400">Pembangunan kompleks perumahan modern dengan fasilitas lengkap di pusat kota.</p>
+                            <a href="#" class="mt-4 inline-block text-yellow-400 hover:underline">Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Contoh Proyek 2 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105" data-aos="fade-up" data-aos-delay="400" data-aos-duration="2000">
+                        <img src="https://placehold.co/600x400/1e293b/a1a1aa?text=Pembangunan+Jembatan+Baru" alt="Proyek Infrastruktur" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-white">Jembatan Siliwangi</h3>
+                            <p class="mt-2 text-gray-400">Proyek pembangunan jembatan yang menghubungkan dua wilayah strategis.</p>
+                            <a href="#" class="mt-4 inline-block text-yellow-400 hover:underline">Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Contoh Proyek 3 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105" data-aos="fade-up" data-aos-delay="600" data-aos-duration="2000">
+                        <img src="https://placehold.co/600x400/1e293b/a1a1aa?text=Gedung+Perkantoran+Pusat" alt="Proyek Gedung" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-white">Gedung Parahyangan Office Tower</h3>
+                            <p class="mt-2 text-gray-400">Pembangunan gedung perkantoran 20 lantai dengan desain futuristik.</p>
+                            <a href="#" class="mt-4 inline-block text-yellow-400 hover:underline">Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Material Konstruksi Section -->
+        <section id="material" class="py-20 bg-gray-800 px-6">
+            <div class="container mx-auto text-center">
+                <h2 class="text-4xl font-bold mb-12" data-aos="fade-up" data-aos-duration="2000">Material Konstruksi</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Contoh Material 1 -->
+                    <div class="bg-gray-700 rounded-lg p-6 shadow-lg" data-aos="fade-up" data-aos-delay="200" data-aos-duration="2000">
+                        <h3 class="text-2xl font-semibold text-white">Besi Beton SNI</h3>
+                        <p class="mt-2 text-gray-400">Kualitas terjamin untuk pondasi bangunan yang kokoh.</p>
+                        <a href="#" class="mt-4 inline-block text-yellow-400 hover:underline">Lihat Detail &rarr;</a>
+                    </div>
+                    <!-- Contoh Material 2 -->
+                    <div class="bg-gray-700 rounded-lg p-6 shadow-lg" data-aos="fade-up" data-aos-delay="400" data-aos-duration="2000">
+                        <h3 class="text-2xl font-semibold text-white">Semen Portland Tipe I</h3>
+                        <p class="mt-2 text-gray-400">Pilihan utama untuk berbagai jenis konstruksi.</p>
+                        <a href="#" class="mt-4 inline-block text-yellow-400 hover:underline">Lihat Detail &rarr;</a>
+                    </div>
+                    <!-- Contoh Material 3 -->
+                    <div class="bg-gray-700 rounded-lg p-6 shadow-lg" data-aos="fade-up" data-aos-delay="600" data-aos-duration="2000">
+                        <h3 class="text-2xl font-semibold text-white">Pasir & Batu Split</h3>
+                        <p class="mt-2 text-gray-400">Material dasar dengan kualitas terbaik dan bersih.</p>
+                        <a href="#" class="mt-4 inline-block text-yellow-400 hover:underline">Lihat Detail &rarr;</a>
+                    </div>
+                    <!-- Contoh Material 4 -->
+                    <div class="bg-gray-700 rounded-lg p-6 shadow-lg" data-aos="fade-up" data-aos-delay="800" data-aos-duration="2000">
+                        <h3 class="text-2xl font-semibold text-white">Keramik & Granit</h3>
+                        <p class="mt-2 text-gray-400">Berbagai pilihan finishing untuk tampilan elegan.</p>
+                        <a href="#" class="mt-4 inline-block text-yellow-400 hover:underline">Lihat Detail &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Tentang Kami Section -->
+        <section id="tentang" class="py-20 px-6">
+            <div class="container mx-auto text-center">
+                <h2 class="text-4xl font-bold mb-6" data-aos="fade-up" data-aos-duration="2000">Tentang Kami</h2>
+                <p class="text-lg text-gray-300 max-w-4xl mx-auto" data-aos="fade-up" data-aos-delay="200" data-aos-duration="2000">
+                    PT Parahyangan Utama Jaya adalah perusahaan yang berdedikasi tinggi dalam industri konstruksi dan pengembangan properti. Dengan pengalaman bertahun-tahun, kami telah berhasil menyelesaikan berbagai proyek, mulai dari infrastruktur hingga perumahan elit. Kami berkomitmen untuk memberikan kualitas terbaik, inovasi, dan layanan profesional kepada setiap klien.
+                </p>
+                <div class="mt-10 flex flex-wrap justify-center gap-8">
+                    <!-- Card Nilai 1 -->
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg max-w-xs" data-aos="fade-up" data-aos-delay="400" data-aos-duration="2000">
+                        <h3 class="text-xl font-semibold text-yellow-400">Kualitas</h3>
+                        <p class="mt-2 text-gray-400">Mengutamakan kualitas material dan pengerjaan di setiap proyek.</p>
+                    </div>
+                    <!-- Card Nilai 2 -->
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg max-w-xs" data-aos="fade-up" data-aos-delay="600" data-aos-duration="2000">
+                        <h3 class="text-xl font-semibold text-yellow-400">Inovasi</h3>
+                        <p class="mt-2 text-gray-400">Selalu mencari solusi dan teknologi terbaru dalam konstruksi.</p>
+                    </div>
+                    <!-- Card Nilai 3 -->
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg max-w-xs" data-aos="fade-up" data-aos-delay="800" data-aos-duration="2000">
+                        <h3 class="text-xl font-semibold text-yellow-400">Integritas</h3>
+                        <p class="mt-2 text-gray-400">Menjunjung tinggi kepercayaan dan etika bisnis yang kuat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak Section -->
+        <section id="kontak" class="py-20 bg-gray-800 px-6">
+            <div class="container mx-auto text-center">
+                <h2 class="text-4xl font-bold mb-6" data-aos="fade-up" data-aos-duration="2000">Hubungi Kami</h2>
+                <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200" data-aos-duration="2000">
+                    Tertarik dengan layanan kami? Silakan hubungi tim profesional kami untuk konsultasi gratis dan penawaran terbaik.
+                </p>
+                <form action="#" method="POST" class="max-w-xl mx-auto space-y-4 text-left" data-aos="fade-up" data-aos-delay="400" data-aos-duration="2000">
+                    <div>
+                        <label for="nama" class="block text-sm font-medium text-gray-400">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" class="mt-1 block w-full px-4 py-2 bg-gray-900 border border-gray-700 rounded-md shadow-sm focus:outline-none focus:ring-yellow-500 focus:border-yellow-500" placeholder="Masukkan nama Anda">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-400">Email</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-2 bg-gray-900 border border-gray-700 rounded-md shadow-sm focus:outline-none focus:ring-yellow-500 focus:border-yellow-500" placeholder="Masukkan email Anda">
+                    </div>
+                    <div>
+                        <label for="pesan" class="block text-sm font-medium text-gray-400">Pesan</label>
+                        <textarea id="pesan" name="pesan" rows="4" class="mt-1 block w-full px-4 py-2 bg-gray-900 border border-gray-700 rounded-md shadow-sm focus:outline-none focus:ring-yellow-500 focus:border-yellow-500" placeholder="Tuliskan pesan Anda"></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="w-full px-8 py-3 bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold rounded-full shadow-lg transform transition-transform duration-300 hover:scale-105">
+                            Kirim Pesan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 px-6 border-t border-gray-700">
+        <div class="container mx-auto text-center md:flex md:justify-between md:items-center">
+            <p>&copy; 2024 PT Parahyangan Utama Jaya. Hak Cipta Dilindungi.</p>
+            <div class="mt-4 md:mt-0 flex justify-center space-x-6">
+                <!-- Tambahkan ikon media sosial di sini jika diperlukan -->
+                <a href="#" class="hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 5.271 3.829 9.68 8.817 10.518V14.807h-2.915v-2.79H12v-2.14c0-2.816 1.708-4.35 4.195-4.35 1.206 0 2.222.09 2.523.13v2.89h-1.71c-1.345 0-1.606.64-1.606 1.57v1.944h3.242l-.42 3.19h-2.822v7.712A10.017 10.017 0 0022 12.017C22 6.484 17.523 2 12 2z" clip-rule="evenodd" /></svg>
+                </a>
+                <a href="#" class="hover:text-white transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.5 12c0 2.15-1.21 4.14-3.08 5.19-.07-.02-.12-.05-.18-.08l-.13-.05c-.17-.07-.33-.16-.5-.25-.33-.18-.68-.38-1.04-.6-2.17-1.32-4.83-1.32-7 0-.36.22-.7.42-1.04.6-.17.09-.33.18-.5.25l-.13.05c-.06.03-.11.06-.18.08C2.71 16.14 1.5 14.15 1.5 12c0-2.22 1.25-4.21 3.16-5.26.08.02.13.05.19.08l.13.05c.17.07.33.16.5.25.33.18.68.38 1.04.6 2.17 1.32 4.83 1.32 7 0 .36-.22.7-.42 1.04-.6.17-.09.33-.18.5-.25l.13-.05c.06-.03.11-.06.18-.08 1.91 1.05 3.16 3.04 3.16 5.26zM12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 6c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" /></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- AOS JS untuk mengaktifkan animasi scroll -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1500, // Durasi animasi default diperpanjang
+        });
+    </script>
+</body>
+</html>
